@@ -1027,11 +1027,27 @@
     "misses": 1,
     "last_tried": "2026-11-26"
   },
-  "JFK-LOS:w6": {
+  "EWR-ACC:w1": {
     "misses": 1,
     "last_tried": "2026-11-28"
   },
-  "IAD-LOS:w1": {
+  "EWR-ABV:w0": {
+    "misses": 1,
+    "last_tried": "2026-11-28"
+  },
+  "IAD-LOS:w0": {
+    "misses": 1,
+    "last_tried": "2026-11-28"
+  },
+  "IAD-ACC:w4": {
+    "misses": 1,
+    "last_tried": "2026-11-28"
+  },
+  "IAD-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-11-28"
+  },
+  "IAD-ABV:w6": {
     "misses": 1,
     "last_tried": "2026-11-28"
   }
