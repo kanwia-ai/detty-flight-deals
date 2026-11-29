@@ -1030,5 +1030,33 @@
   "ATL-OUA:w0": {
     "misses": 1,
     "last_tried": "2026-11-29"
+  },
+  "JFK-LOS:w6": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
+  },
+  "EWR-LOS:w5": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
+  },
+  "EWR-ACC:w1": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
+  },
+  "EWR-ABV:w0": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
+  },
+  "IAD-LOS:w1": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
+  },
+  "IAD-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
+  },
+  "IAD-ABV:w6": {
+    "misses": 1,
+    "last_tried": "2026-11-29"
   }
 }
