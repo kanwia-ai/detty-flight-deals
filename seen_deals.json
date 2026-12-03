@@ -159,18 +159,6 @@
     "last_seen": "2026-11-07",
     "dest_name": "Zanzibar"
   },
-  "digest:JFK-TNR-std": {
-    "price": 1325,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Antananarivo"
-  },
-  "digest:EWR-TNR-std": {
-    "price": 1372,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Antananarivo"
-  },
   "digest:JFK-LFW-std": {
     "price": 1261,
     "tier": "digest",
@@ -357,41 +345,11 @@
     "last_seen": "2026-10-24",
     "dest_name": "Dar es Salaam"
   },
-  "digest:ATL-ADD-detty-2026": {
-    "price": 1126,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Addis Ababa"
-  },
-  "digest:JFK-JNB-std": {
-    "price": 919,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Johannesburg"
-  },
   "digest:JFK-JNB-detty-2026": {
     "price": 1228,
     "tier": "digest",
     "last_seen": "2026-11-07",
     "dest_name": "Johannesburg"
-  },
-  "digest:IAD-LOS-std": {
-    "price": 878,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Lagos"
-  },
-  "digest:JFK-HRE-detty-2026": {
-    "price": 1610,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Harare"
-  },
-  "digest:JFK-GBE-std": {
-    "price": 1481,
-    "tier": "digest",
-    "last_seen": "2026-10-03",
-    "dest_name": "Gaborone"
   },
   "digest:IAD-JNB-std": {
     "price": 998,
