@@ -172,5 +172,11 @@
     "destination": "Casablanca",
     "price": 495,
     "tier": "mistake"
+  },
+  "https://www.theflightdeal.com/2026/12/02/iberia-new-york-tangier-morocco-485-basic-economy-725-regular-economy-roundtrip-including-all-taxes/": {
+    "last_seen": "2026-12-03T11:30:23.713701",
+    "destination": "Morocco",
+    "price": 485,
+    "tier": "mistake"
   }
 }
