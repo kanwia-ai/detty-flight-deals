@@ -118,9 +118,9 @@
     "dest_name": "Cotonou"
   },
   "digest:JFK-NSI-std": {
-    "price": 894,
+    "price": 906,
     "tier": "digest",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-05",
     "dest_name": "Yaound\u00e9"
   },
   "digest:JFK-DSS-std": {
@@ -214,9 +214,9 @@
     "dest_name": "Cairo"
   },
   "digest:JFK-CAI-std": {
-    "price": 671,
+    "price": 686,
     "tier": "digest",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-05",
     "dest_name": "Cairo"
   },
   "digest:ATL-ADD-std": {
@@ -322,9 +322,9 @@
     "dest_name": "Algiers"
   },
   "digest:JFK-WDH-std": {
-    "price": 1341,
-    "tier": "digest",
-    "last_seen": "2026-11-28",
+    "price": 901,
+    "tier": "wow",
+    "last_seen": "2026-12-05",
     "dest_name": "Windhoek"
   },
   "digest:ATL-LUN-detty-2026": {
@@ -628,9 +628,9 @@
     "dest_name": "Douala"
   },
   "digest:JFK-BKO-std": {
-    "price": 932,
+    "price": 928,
     "tier": "digest",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-05",
     "dest_name": "Bamako"
   },
   "digest:IAD-FNA-std": {
@@ -752,5 +752,41 @@
     "tier": "digest",
     "last_seen": "2026-11-28",
     "dest_name": "Marrakesh"
+  },
+  "wow:JFK-WDH-std": {
+    "price": 901,
+    "tier": "wow",
+    "last_seen": "2026-12-05",
+    "dest_name": "Windhoek"
+  },
+  "digest:JFK-JNB-std": {
+    "price": 966,
+    "tier": "digest",
+    "last_seen": "2026-12-05",
+    "dest_name": "Johannesburg"
+  },
+  "digest:JFK-CPT-std": {
+    "price": 1100,
+    "tier": "digest",
+    "last_seen": "2026-12-05",
+    "dest_name": "Cape Town"
+  },
+  "digest:JFK-PHC-std": {
+    "price": 1268,
+    "tier": "digest",
+    "last_seen": "2026-12-05",
+    "dest_name": "Port Harcourt"
+  },
+  "digest:IAD-LUN-std": {
+    "price": 1264,
+    "tier": "digest",
+    "last_seen": "2026-12-05",
+    "dest_name": "Lusaka"
+  },
+  "digest:JFK-GBE-std": {
+    "price": 1456,
+    "tier": "digest",
+    "last_seen": "2026-12-05",
+    "dest_name": "Gaborone"
   }
 }
