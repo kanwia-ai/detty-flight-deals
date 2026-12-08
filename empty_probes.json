@@ -691,10 +691,6 @@
     "misses": 3,
     "last_tried": "2026-12-04"
   },
-  "ATL-ACC:w1": {
-    "misses": 2,
-    "last_tried": "2026-11-17"
-  },
   "ATL-LOS:w6": {
     "misses": 2,
     "last_tried": "2026-11-18"
@@ -959,14 +955,6 @@
     "misses": 1,
     "last_tried": "2026-11-24"
   },
-  "ATL-TUN:w4": {
-    "misses": 1,
-    "last_tried": "2026-11-24"
-  },
-  "ATL-ALG:w4": {
-    "misses": 1,
-    "last_tried": "2026-11-24"
-  },
   "JFK-LOS:w4": {
     "misses": 2,
     "last_tried": "2026-11-25"
@@ -977,14 +965,6 @@
   },
   "IAD-ABV:w6": {
     "misses": 2,
-    "last_tried": "2026-11-30"
-  },
-  "JFK-LLW:w2": {
-    "misses": 1,
-    "last_tried": "2026-11-30"
-  },
-  "JFK-MPM:w2": {
-    "misses": 1,
     "last_tried": "2026-11-30"
   },
   "IAD-LOS:w0": {
@@ -1423,8 +1403,16 @@
     "misses": 2,
     "last_tried": "2026-12-06"
   },
-  "ATL-ABV:w1": {
+  "JFK-FIH:w2": {
     "misses": 1,
-    "last_tried": "2026-12-07"
+    "last_tried": "2026-12-08"
+  },
+  "ATL-COO:w2": {
+    "misses": 1,
+    "last_tried": "2026-12-08"
+  },
+  "IAD-LOS:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-08"
   }
 }
