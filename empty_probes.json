@@ -1222,5 +1222,9 @@
   "EWR-CMN:w4": {
     "misses": 1,
     "last_tried": "2026-12-08"
+  },
+  "ATL-LOS:w5": {
+    "misses": 1,
+    "last_tried": "2026-12-09"
   }
 }
