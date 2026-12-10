@@ -1224,10 +1224,22 @@
     "last_tried": "2026-12-08"
   },
   "JFK-ABV:w4": {
-    "misses": 1,
+    "misses": 2,
     "last_tried": "2026-12-10"
   },
   "ATL-ABV:w0": {
+    "misses": 2,
+    "last_tried": "2026-12-10"
+  },
+  "EWR-LOS:w0": {
+    "misses": 1,
+    "last_tried": "2026-12-10"
+  },
+  "IAD-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-10"
+  },
+  "ATL-ACC:w5": {
     "misses": 1,
     "last_tried": "2026-12-10"
   }
