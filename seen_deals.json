@@ -5,12 +5,6 @@
     "last_seen": "2026-11-07",
     "dest_name": "Abuja"
   },
-  "digest:EWR-LOS-detty-2026": {
-    "price": 1217,
-    "tier": "digest",
-    "last_seen": "2026-10-10",
-    "dest_name": "Lagos"
-  },
   "digest:IAD-ABJ-detty-2026": {
     "price": 922,
     "tier": "digest",
@@ -40,12 +34,6 @@
     "tier": "digest",
     "last_seen": "2026-11-07",
     "dest_name": "Douala"
-  },
-  "digest:IAD-DSS-detty-2026": {
-    "price": 1031,
-    "tier": "digest",
-    "last_seen": "2026-10-10",
-    "dest_name": "Dakar"
   },
   "digest:IAD-LOS-detty-2026": {
     "price": 1160,
@@ -89,12 +77,6 @@
     "last_seen": "2026-11-07",
     "dest_name": "Lagos"
   },
-  "wow:JFK-NSI-detty-2026": {
-    "price": 895,
-    "tier": "wow",
-    "last_seen": "2026-10-10",
-    "dest_name": "Yaound\u00e9"
-  },
   "digest:JFK-NSI-detty-2026": {
     "price": 899,
     "tier": "digest",
@@ -134,12 +116,6 @@
     "tier": "digest",
     "last_seen": "2026-11-28",
     "dest_name": "Cotonou"
-  },
-  "digest:JFK-ALG-std": {
-    "price": 640,
-    "tier": "digest",
-    "last_seen": "2026-10-10",
-    "dest_name": "Algiers"
   },
   "digest:ATL-LUN-std": {
     "price": 1117,
@@ -200,12 +176,6 @@
     "tier": "digest",
     "last_seen": "2026-11-21",
     "dest_name": "Casablanca"
-  },
-  "digest:IAD-RAK-detty-2026": {
-    "price": 771,
-    "tier": "digest",
-    "last_seen": "2026-10-10",
-    "dest_name": "Marrakesh"
   },
   "digest:IAD-CAI-detty-2026": {
     "price": 764,
@@ -285,12 +255,6 @@
     "last_seen": "2026-11-07",
     "dest_name": "Seychelles"
   },
-  "digest:JFK-CMN-detty-2026": {
-    "price": 681,
-    "tier": "digest",
-    "last_seen": "2026-10-10",
-    "dest_name": "Casablanca"
-  },
   "digest:IAD-NBO-detty-2026": {
     "price": 899,
     "tier": "digest",
@@ -357,12 +321,6 @@
     "last_seen": "2026-11-28",
     "dest_name": "Johannesburg"
   },
-  "wow:IAD-BKO-detty-2026": {
-    "price": 1120,
-    "tier": "wow",
-    "last_seen": "2026-10-10",
-    "dest_name": "Bamako"
-  },
   "digest:JFK-EBB-detty-2026": {
     "price": 1121,
     "tier": "digest",
@@ -380,12 +338,6 @@
     "tier": "digest",
     "last_seen": "2026-10-24",
     "dest_name": "Cape Town"
-  },
-  "digest:IAD-KGL-detty-2026": {
-    "price": 1128,
-    "tier": "digest",
-    "last_seen": "2026-10-10",
-    "dest_name": "Kigali"
   },
   "digest:IAD-MRU-detty-2026": {
     "price": 1390,
