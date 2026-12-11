@@ -1231,16 +1231,20 @@
     "misses": 2,
     "last_tried": "2026-12-10"
   },
-  "EWR-LOS:w0": {
-    "misses": 1,
-    "last_tried": "2026-12-10"
-  },
-  "IAD-ABV:w1": {
-    "misses": 1,
-    "last_tried": "2026-12-10"
-  },
   "ATL-ACC:w5": {
+    "misses": 2,
+    "last_tried": "2026-12-11"
+  },
+  "JFK-OUA:w3": {
     "misses": 1,
-    "last_tried": "2026-12-10"
+    "last_tried": "2026-12-11"
+  },
+  "IAD-ACC:w0": {
+    "misses": 1,
+    "last_tried": "2026-12-11"
+  },
+  "ATL-LOS:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-11"
   }
 }
