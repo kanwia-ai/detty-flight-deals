@@ -418,9 +418,9 @@
     "dest_name": "Johannesburg"
   },
   "digest:IAD-EBB-std": {
-    "price": 904,
+    "price": 981,
     "tier": "digest",
-    "last_seen": "2026-10-17",
+    "last_seen": "2026-12-12",
     "dest_name": "Entebbe"
   },
   "digest:JFK-DAR-std": {
@@ -514,9 +514,9 @@
     "dest_name": "Dar es Salaam"
   },
   "digest:JFK-KGL-std": {
-    "price": 878,
+    "price": 887,
     "tier": "digest",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-12",
     "dest_name": "Kigali"
   },
   "digest:JFK-FNA-detty-2026": {
@@ -598,9 +598,9 @@
     "dest_name": "Lom\u00e9"
   },
   "digest:IAD-GBE-std": {
-    "price": 1499,
+    "price": 1464,
     "tier": "digest",
-    "last_seen": "2026-11-14",
+    "last_seen": "2026-12-12",
     "dest_name": "Gaborone"
   },
   "digest:ATL-ROB-detty-2026": {
@@ -736,9 +736,33 @@
     "dest_name": "Lusaka"
   },
   "digest:JFK-GBE-std": {
-    "price": 1456,
+    "price": 1288,
     "tier": "digest",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-12",
     "dest_name": "Gaborone"
+  },
+  "digest:JFK-FNA-std": {
+    "price": 1390,
+    "tier": "digest",
+    "last_seen": "2026-12-12",
+    "dest_name": "Freetown"
+  },
+  "digest:JFK-TNR-std": {
+    "price": 1346,
+    "tier": "digest",
+    "last_seen": "2026-12-12",
+    "dest_name": "Antananarivo"
+  },
+  "digest:IAD-WDH-std": {
+    "price": 1421,
+    "tier": "digest",
+    "last_seen": "2026-12-12",
+    "dest_name": "Windhoek"
+  },
+  "digest:IAD-TNR-std": {
+    "price": 1432,
+    "tier": "digest",
+    "last_seen": "2026-12-12",
+    "dest_name": "Antananarivo"
   }
 }

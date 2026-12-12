@@ -1243,12 +1243,32 @@
     "misses": 2,
     "last_tried": "2026-12-11"
   },
-  "EWR-LOS:w0": {
+  "IAD-ADD:w5": {
     "misses": 1,
-    "last_tried": "2026-12-11"
+    "last_tried": "2026-12-12"
   },
-  "ATL-LOS:w5": {
+  "IAD-NBO:w5": {
     "misses": 1,
-    "last_tried": "2026-12-11"
+    "last_tried": "2026-12-12"
+  },
+  "IAD-BJL:w5": {
+    "misses": 1,
+    "last_tried": "2026-12-12"
+  },
+  "IAD-CKY:w5": {
+    "misses": 1,
+    "last_tried": "2026-12-12"
+  },
+  "JFK-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-12"
+  },
+  "IAD-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-12"
+  },
+  "ATL-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-12"
   }
 }
