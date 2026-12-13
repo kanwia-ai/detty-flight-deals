@@ -1518,5 +1518,29 @@
   "ATL-TUN:w0": {
     "misses": 1,
     "last_tried": "2026-12-13"
+  },
+  "JFK-ACC:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-13"
+  },
+  "JFK-ACC:w0": {
+    "misses": 1,
+    "last_tried": "2026-12-13"
+  },
+  "JFK-ABV:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-13"
+  },
+  "EWR-LOS:w0": {
+    "misses": 1,
+    "last_tried": "2026-12-13"
+  },
+  "ATL-LOS:w5": {
+    "misses": 1,
+    "last_tried": "2026-12-13"
+  },
+  "ATL-ACC:w1": {
+    "misses": 1,
+    "last_tried": "2026-12-13"
   }
 }
