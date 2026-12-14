@@ -623,10 +623,6 @@
     "misses": 4,
     "last_tried": "2026-11-30"
   },
-  "EWR-LOS:w1": {
-    "misses": 3,
-    "last_tried": "2026-11-23"
-  },
   "ATL-ACC:w0": {
     "misses": 3,
     "last_tried": "2026-11-28"
@@ -688,16 +684,12 @@
     "last_tried": "2026-12-04"
   },
   "EWR-ABV:w6": {
-    "misses": 2,
-    "last_tried": "2026-11-23"
-  },
-  "EWR-ACC:w5": {
-    "misses": 2,
-    "last_tried": "2026-11-23"
+    "misses": 3,
+    "last_tried": "2026-12-14"
   },
   "JFK-ABV:w6": {
-    "misses": 2,
-    "last_tried": "2026-11-23"
+    "misses": 3,
+    "last_tried": "2026-12-14"
   },
   "EWR-LOS:w4": {
     "misses": 2,
@@ -1179,14 +1171,6 @@
     "misses": 2,
     "last_tried": "2026-12-06"
   },
-  "JFK-FIH:w2": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
-  "ATL-COO:w2": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
   "IAD-LOS:w1": {
     "misses": 2,
     "last_tried": "2026-12-08"
@@ -1520,27 +1504,47 @@
     "last_tried": "2026-12-13"
   },
   "JFK-ACC:w4": {
-    "misses": 1,
-    "last_tried": "2026-12-13"
+    "misses": 2,
+    "last_tried": "2026-12-14"
   },
   "JFK-ACC:w0": {
-    "misses": 1,
-    "last_tried": "2026-12-13"
+    "misses": 2,
+    "last_tried": "2026-12-14"
   },
   "JFK-ABV:w1": {
-    "misses": 1,
-    "last_tried": "2026-12-13"
+    "misses": 2,
+    "last_tried": "2026-12-14"
   },
   "EWR-LOS:w0": {
-    "misses": 1,
-    "last_tried": "2026-12-13"
+    "misses": 2,
+    "last_tried": "2026-12-14"
   },
   "ATL-LOS:w5": {
-    "misses": 1,
-    "last_tried": "2026-12-13"
+    "misses": 2,
+    "last_tried": "2026-12-14"
   },
   "ATL-ACC:w1": {
+    "misses": 2,
+    "last_tried": "2026-12-14"
+  },
+  "JFK-NIM:w2": {
     "misses": 1,
-    "last_tried": "2026-12-13"
+    "last_tried": "2026-12-14"
+  },
+  "EWR-NIM:w2": {
+    "misses": 1,
+    "last_tried": "2026-12-14"
+  },
+  "ATL-DAR:w2": {
+    "misses": 1,
+    "last_tried": "2026-12-14"
+  },
+  "ATL-TNR:w2": {
+    "misses": 1,
+    "last_tried": "2026-12-14"
+  },
+  "ATL-LOS:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-14"
   }
 }
