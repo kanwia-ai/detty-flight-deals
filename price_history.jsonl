@@ -197826,3 +197826,4 @@
 {"searched_at": "2026-12-15T07:38:31.846215", "origin": "ATL", "destination": "ALG", "travel_date": "2027-04-16", "return_date": "2027-04-26", "price": 850, "source": "fast_flights", "days_until_travel": 121, "season": "shoulder"}
 {"searched_at": "2026-12-15T07:38:48.578829", "origin": "EWR", "destination": "LOS", "travel_date": "2026-12-22", "return_date": "2027-01-05", "price": 2761, "source": "fast_flights", "days_until_travel": 6, "season": "peak"}
 {"searched_at": "2026-12-15T07:39:03.308346", "origin": "IAD", "destination": "ACC", "travel_date": "2026-12-26", "return_date": "2027-01-09", "price": 2418, "source": "fast_flights", "days_until_travel": 10, "season": "peak"}
+{"searched_at": "2026-12-15T12:32:34.229939", "origin": "EWR", "destination": "LOS", "travel_date": "2026-12-22", "return_date": "2027-01-05", "price": 2761, "source": "fast_flights", "days_until_travel": 6, "season": "peak"}
