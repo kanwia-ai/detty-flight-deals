@@ -691,37 +691,17 @@
     "misses": 3,
     "last_tried": "2026-12-14"
   },
-  "EWR-LOS:w4": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
-  },
-  "IAD-ABV:w4": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
-  },
   "ATL-LOS:w0": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
-  },
-  "ATL-ABV:w4": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
+    "misses": 3,
+    "last_tried": "2026-12-15"
   },
   "JFK-LOS:w1": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
-  },
-  "IAD-LOS:w4": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
-  },
-  "IAD-ACC:w5": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
+    "misses": 3,
+    "last_tried": "2026-12-15"
   },
   "ATL-ABV:w6": {
-    "misses": 2,
-    "last_tried": "2026-11-24"
+    "misses": 3,
+    "last_tried": "2026-12-15"
   },
   "JFK-LOS:w4": {
     "misses": 2,
@@ -1179,26 +1159,6 @@
     "misses": 2,
     "last_tried": "2026-12-08"
   },
-  "EWR-DLA:w4": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
-  "EWR-ROB:w4": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
-  "EWR-PHC:w4": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
-  "EWR-SEZ:w4": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
-  "EWR-CMN:w4": {
-    "misses": 1,
-    "last_tried": "2026-12-08"
-  },
   "JFK-ABV:w4": {
     "misses": 2,
     "last_tried": "2026-12-10"
@@ -1548,7 +1508,51 @@
     "last_tried": "2026-12-14"
   },
   "EWR-ACC:w5": {
+    "misses": 2,
+    "last_tried": "2026-12-15"
+  },
+  "JFK-DSS:w4": {
     "misses": 1,
-    "last_tried": "2026-12-14"
+    "last_tried": "2026-12-15"
+  },
+  "JFK-OUA:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "JFK-NIM:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "JFK-ASM:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "EWR-CKY:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "EWR-KGL:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "EWR-RAK:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "EWR-TUN:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "ATL-OUA:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "ATL-TNR:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
+  },
+  "ATL-RAK:w4": {
+    "misses": 1,
+    "last_tried": "2026-12-15"
   }
 }
