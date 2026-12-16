@@ -1188,10 +1188,406 @@
     "last_tried": "2026-12-16"
   },
   "JFK-FNA:w6": {
+    "misses": 2,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-DSS:w6": {
     "misses": 1,
     "last_tried": "2026-12-16"
   },
-  "JFK-CPT:w6": {
+  "JFK-ABJ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-LFW:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-DLA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-NSI:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-ADD:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-NIM:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-BKO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-ASM:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "JFK-MRU:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-DSS:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-COO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-DLA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-FIH:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-ADD:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-BJL:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-ROB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-OUA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-BKO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-PHC:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-KGL:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-DAR:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-ZNZ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-ASM:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-CPT:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-HRE:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-LUN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-LLW:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-MPM:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-GBE:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-TNR:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-MRU:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-CAI:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-CMN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-TUN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-ALG:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-DSS:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-FNA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-ABJ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-LFW:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-COO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-DLA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-NSI:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-FIH:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-ADD:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-NBO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-JNB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-BJL:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-CKY:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-ROB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-OUA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-BKO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-PHC:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-KGL:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-EBB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-DAR:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-ZNZ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-ASM:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-CPT:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-HRE:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-LUN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-LLW:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-MPM:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-GBE:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-TNR:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-MRU:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-SEZ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-CAI:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-CMN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-TUN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "IAD-ALG:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-FNA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-ABJ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-LFW:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-COO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-DLA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-NSI:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-FIH:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-ADD:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-NBO:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-JNB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-BJL:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-CKY:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-ROB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-OUA:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-PHC:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-EBB:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-CPT:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-HRE:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-LUN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-WDH:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-TNR:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-MRU:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-SEZ:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-CAI:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-CMN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-RAK:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-TUN:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "ATL-ALG:w6": {
+    "misses": 1,
+    "last_tried": "2026-12-16"
+  },
+  "EWR-LOS:w1": {
     "misses": 1,
     "last_tried": "2026-12-16"
   }
