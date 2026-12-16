@@ -1194,9 +1194,5 @@
   "JFK-CPT:w6": {
     "misses": 1,
     "last_tried": "2026-12-16"
-  },
-  "EWR-LOS:w1": {
-    "misses": 1,
-    "last_tried": "2026-12-16"
   }
 }
