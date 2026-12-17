@@ -113,12 +113,6 @@
     "last_seen": "2026-11-28",
     "dest_name": "Cotonou"
   },
-  "digest:ATL-LUN-std": {
-    "price": 1117,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Lusaka"
-  },
   "digest:IAD-ROB-std": {
     "price": 1053,
     "tier": "digest",
@@ -149,12 +143,6 @@
     "last_seen": "2026-11-14",
     "dest_name": "Monrovia"
   },
-  "digest:JFK-TUN-std": {
-    "price": 699,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Tunis"
-  },
   "digest:JFK-TUN-detty-2026": {
     "price": 699,
     "tier": "digest",
@@ -184,12 +172,6 @@
     "tier": "digest",
     "last_seen": "2026-12-05",
     "dest_name": "Cairo"
-  },
-  "digest:ATL-ADD-std": {
-    "price": 1000,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Addis Ababa"
   },
   "digest:IAD-NSI-std": {
     "price": 1148,
@@ -238,12 +220,6 @@
     "tier": "digest",
     "last_seen": "2026-11-07",
     "dest_name": "Cape Town"
-  },
-  "digest:JFK-ADD-std": {
-    "price": 982,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Addis Ababa"
   },
   "digest:IAD-SEZ-detty-2026": {
     "price": 1328,
@@ -353,12 +329,6 @@
     "last_seen": "2026-10-24",
     "dest_name": "Addis Ababa"
   },
-  "digest:ATL-ASM-std": {
-    "price": 1018,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Asmara"
-  },
   "digest:IAD-CPT-std": {
     "price": 998,
     "tier": "digest",
@@ -376,18 +346,6 @@
     "tier": "digest",
     "last_seen": "2026-11-28",
     "dest_name": "Zanzibar"
-  },
-  "digest:IAD-ADD-std": {
-    "price": 900,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Addis Ababa"
-  },
-  "digest:EWR-TUN-std": {
-    "price": 699,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Tunis"
   },
   "digest:ATL-JNB-std": {
     "price": 998,
@@ -412,18 +370,6 @@
     "tier": "digest",
     "last_seen": "2026-11-28",
     "dest_name": "Dar es Salaam"
-  },
-  "digest:EWR-CAI-std": {
-    "price": 705,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Cairo"
-  },
-  "digest:IAD-ZNZ-std": {
-    "price": 1113,
-    "tier": "digest",
-    "last_seen": "2026-10-17",
-    "dest_name": "Zanzibar"
   },
   "digest:EWR-FIH-std": {
     "price": 984,
