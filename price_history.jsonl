@@ -198457,3 +198457,5 @@
 {"searched_at": "2026-12-16T20:03:41.606467", "origin": "ATL", "destination": "DSS", "travel_date": "2027-02-14", "return_date": "2027-02-24", "price": 1300, "source": "fast_flights", "days_until_travel": 59, "season": "peak"}
 {"searched_at": "2026-12-16T20:07:12.001275", "origin": "ATL", "destination": "ASM", "travel_date": "2027-03-14", "return_date": "2027-03-24", "price": 1928, "source": "fast_flights", "days_until_travel": 87, "season": "shoulder"}
 {"searched_at": "2026-12-17T16:32:52.629122", "origin": "ATL", "destination": "DAR", "travel_date": "2027-03-30", "return_date": "2027-04-09", "price": 1254, "source": "fast_flights", "days_until_travel": 102, "season": "shoulder"}
+{"searched_at": "2026-12-18T16:14:59.210517", "origin": "IAD", "destination": "NSI", "travel_date": "2027-05-13", "return_date": "2027-05-23", "price": 1190, "source": "fast_flights", "days_until_travel": 145, "season": "shoulder"}
+{"searched_at": "2026-12-18T16:24:00.894126", "origin": "ATL", "destination": "PHC", "travel_date": "2027-06-10", "return_date": "2027-06-20", "price": 1855, "source": "fast_flights", "days_until_travel": 173, "season": "summer"}
