@@ -671,10 +671,6 @@
     "misses": 3,
     "last_tried": "2026-12-02"
   },
-  "IAD-ABV:w0": {
-    "misses": 3,
-    "last_tried": "2026-12-02"
-  },
   "IAD-LOS:w6": {
     "misses": 3,
     "last_tried": "2026-12-04"
@@ -744,8 +740,8 @@
     "last_tried": "2026-12-02"
   },
   "JFK-LOS:w0": {
-    "misses": 2,
-    "last_tried": "2026-12-02"
+    "misses": 3,
+    "last_tried": "2026-12-23"
   },
   "EWR-ACC:w6": {
     "misses": 2,
@@ -4328,7 +4324,7 @@
     "last_tried": "2026-12-22"
   },
   "EWR-ABV:w0": {
-    "misses": 1,
-    "last_tried": "2026-12-22"
+    "misses": 2,
+    "last_tried": "2026-12-23"
   }
 }

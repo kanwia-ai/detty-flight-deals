@@ -198682,3 +198682,4 @@
 {"searched_at": "2026-12-22T17:43:33.993329", "origin": "ATL", "destination": "WDH", "travel_date": "2027-06-04", "return_date": "2027-06-14", "price": 2431, "source": "fast_flights", "days_until_travel": 163, "season": "summer"}
 {"searched_at": "2026-12-22T17:43:37.421720", "origin": "ATL", "destination": "TNR", "travel_date": "2027-02-12", "return_date": "2027-02-22", "price": 1752, "source": "fast_flights", "days_until_travel": 51, "season": "peak"}
 {"searched_at": "2026-12-22T17:44:04.805161", "origin": "ATL", "destination": "CAI", "travel_date": "2027-02-12", "return_date": "2027-02-22", "price": 806, "source": "fast_flights", "days_until_travel": 51, "season": "peak"}
+{"searched_at": "2026-12-23T02:03:25.292164", "origin": "IAD", "destination": "ABV", "travel_date": "2026-12-28", "return_date": "2027-01-11", "price": 2278, "source": "fast_flights", "days_until_travel": 4, "season": "peak"}
