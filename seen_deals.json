@@ -23,12 +23,6 @@
     "last_seen": "2026-11-07",
     "dest_name": "Abuja"
   },
-  "digest:IAD-ACC-detty-2026": {
-    "price": 1307,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Accra"
-  },
   "digest:IAD-DLA-detty-2026": {
     "price": 1026,
     "tier": "digest",
@@ -58,12 +52,6 @@
     "tier": "digest",
     "last_seen": "2026-11-21",
     "dest_name": "Cotonou"
-  },
-  "digest:JFK-DLA-detty-2026": {
-    "price": 917,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Douala"
   },
   "digest:JFK-LFW-detty-2026": {
     "price": 1238,
@@ -143,12 +131,6 @@
     "last_seen": "2026-11-14",
     "dest_name": "Monrovia"
   },
-  "digest:JFK-TUN-detty-2026": {
-    "price": 699,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Tunis"
-  },
   "digest:IAD-TUN-detty-2026": {
     "price": 748,
     "tier": "digest",
@@ -191,23 +173,11 @@
     "last_seen": "2026-11-21",
     "dest_name": "Conakry"
   },
-  "digest:JFK-NBO-detty-2026": {
-    "price": 799,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Nairobi"
-  },
   "digest:ATL-PHC-detty-2026": {
     "price": 1496,
     "tier": "digest",
     "last_seen": "2026-11-21",
     "dest_name": "Port Harcourt"
-  },
-  "digest:IAD-ADD-detty-2026": {
-    "price": 925,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Addis Ababa"
   },
   "digest:JFK-PHC-detty-2026": {
     "price": 1565,
@@ -226,12 +196,6 @@
     "tier": "digest",
     "last_seen": "2026-11-07",
     "dest_name": "Seychelles"
-  },
-  "digest:IAD-NBO-detty-2026": {
-    "price": 899,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Nairobi"
   },
   "digest:JFK-KGL-detty-2026": {
     "price": 1007,
@@ -269,18 +233,6 @@
     "last_seen": "2026-11-21",
     "dest_name": "Lusaka"
   },
-  "digest:JFK-DAR-detty-2026": {
-    "price": 1000,
-    "tier": "wow",
-    "last_seen": "2026-10-24",
-    "dest_name": "Dar es Salaam"
-  },
-  "digest:EWR-DAR-detty-2026": {
-    "price": 1000,
-    "tier": "wow",
-    "last_seen": "2026-10-24",
-    "dest_name": "Dar es Salaam"
-  },
   "digest:JFK-JNB-detty-2026": {
     "price": 1228,
     "tier": "digest",
@@ -305,12 +257,6 @@
     "last_seen": "2026-11-21",
     "dest_name": "Cotonou"
   },
-  "digest:IAD-CPT-detty-2026": {
-    "price": 1187,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Cape Town"
-  },
   "digest:IAD-MRU-detty-2026": {
     "price": 1390,
     "tier": "digest",
@@ -322,12 +268,6 @@
     "tier": "digest",
     "last_seen": "2026-11-21",
     "dest_name": "Windhoek"
-  },
-  "digest:JFK-ADD-detty-2026": {
-    "price": 982,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Addis Ababa"
   },
   "digest:IAD-CPT-std": {
     "price": 998,
@@ -383,59 +323,11 @@
     "last_seen": "2026-11-14",
     "dest_name": "Mauritius"
   },
-  "digest:EWR-NBO-detty-2026": {
-    "price": 799,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Nairobi"
-  },
   "digest:ATL-CPT-detty-2026": {
     "price": 1369,
     "tier": "digest",
     "last_seen": "2026-11-21",
     "dest_name": "Cape Town"
-  },
-  "digest:IAD-PHC-detty-2026": {
-    "price": 1484,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Port Harcourt"
-  },
-  "wow:JFK-DAR-detty-2026": {
-    "price": 1000,
-    "tier": "wow",
-    "last_seen": "2026-10-24",
-    "dest_name": "Dar es Salaam"
-  },
-  "wow:EWR-DAR-detty-2026": {
-    "price": 1000,
-    "tier": "wow",
-    "last_seen": "2026-10-24",
-    "dest_name": "Dar es Salaam"
-  },
-  "digest:EWR-TUN-detty-2026": {
-    "price": 699,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Tunis"
-  },
-  "digest:ATL-NBO-detty-2026": {
-    "price": 949,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Nairobi"
-  },
-  "digest:EWR-PHC-detty-2026": {
-    "price": 1702,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Port Harcourt"
-  },
-  "digest:IAD-DAR-detty-2026": {
-    "price": 1099,
-    "tier": "digest",
-    "last_seen": "2026-10-24",
-    "dest_name": "Dar es Salaam"
   },
   "digest:JFK-KGL-std": {
     "price": 887,
