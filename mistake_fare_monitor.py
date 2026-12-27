@@ -85,7 +85,23 @@ COUNTRY_THRESHOLDS = {
     "cameroon": {"normal": 1000, "good": 800, "great": 600, "wow": 600},
     "congo": {"normal": 1500, "good": 1100, "great": 850, "wow": 850},
     "drc": {"normal": 1500, "good": 1100, "great": 850, "wow": 850},
+    # North Africa — synced with deal_finder.py. 2026-12: without these the
+    # $1200 default made Iberia's recurring ~$490 New York–Casablanca sale
+    # an OMO five times in three months.
+    "egypt": {"normal": 900, "good": 700, "great": 625, "wow": 550},
+    "morocco": {"normal": 850, "good": 650, "great": 575, "wow": 500},
+    "tunisia": {"normal": 950, "good": 750, "great": 650, "wow": 550},
+    "algeria": {"normal": 900, "good": 700, "great": 625, "wow": 550},
 }
+CITY_THRESHOLDS.update({
+    "cairo": COUNTRY_THRESHOLDS["egypt"],
+    "casablanca": COUNTRY_THRESHOLDS["morocco"],
+    "marrakech": COUNTRY_THRESHOLDS["morocco"],
+    "marrakesh": COUNTRY_THRESHOLDS["morocco"],
+    "tangier": COUNTRY_THRESHOLDS["morocco"],
+    "tunis": COUNTRY_THRESHOLDS["tunisia"],
+    "algiers": COUNTRY_THRESHOLDS["algeria"],
+})
 
 # RSS feeds with source names.
 # 2026-08-13 audit: secretflying killed RSS (every /feed/ URL serves the site
@@ -271,6 +287,28 @@ def is_valid_origin(text: str) -> bool:
     return extract_origin(text) is not None
 
 
+# Packages, hotels and cruises are not fares. 2026-11/12: a travelpirates
+# "7 nights in Cairo, $1,699 per person — approximately $243 per person,
+# per night, airfare from several US cities" package alerted twice as a
+# $243 Egypt mistake fare: the lowest dollar figure in a package post is a
+# per-night or hotel price, never the flight.
+PACKAGE_URL_RE = re.compile(
+    r"/(packages?|hotels?|cruises?|vacations?|tours?|holidays?)/", re.IGNORECASE)
+# Wording that only a package uses. Bare "hotel" / "resort" are not in the
+# list: fly4free flight blurbs say "treat yourself to luxury resorts".
+PACKAGE_TEXT_RE = re.compile(
+    r"\b\d+[- ]nights?\b|\bnights? (?:stay|accommodation)|\bper night\b|/(?:double|night)\b"
+    r"|\bp\.p\.|\bpackages?\b|\ball[- ]inclusive\b|\bcruises?\b"
+    r"|\bincludes? (?:round[- ]?trip )?airfare\b"
+    r"|\bflights? (?:\+|and|&|plus) (?:hotel|stay|accommodation)"
+    r"|\bhotel (?:stay|\+)|\bresort stay\b", re.IGNORECASE)
+
+
+def is_package(text: str, link: str = "") -> bool:
+    """True for package / hotel / cruise posts, by URL section or wording."""
+    return bool(PACKAGE_URL_RE.search(link or "")) or bool(PACKAGE_TEXT_RE.search(text))
+
+
 # ============================================================
 # PARSING
 # ============================================================
@@ -392,6 +430,10 @@ def consider_entry(title: str, summary: str, link: str, source_name: str,
 
     # Check if origin is in the US
     if not is_valid_origin(full_text):
+        return
+
+    # Flights only — a package's lowest price is never the fare
+    if is_package(full_text, link):
         return
 
     # Extract price and destination
