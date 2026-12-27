@@ -1,7 +1,8 @@
 """
 Detty Flight Deals - Mistake Fare Monitor
 Monitors deal sites (RSS + secretflying scrape) for Africa mistake fares:
-explicitly-labeled error fares, or unlabeled fares ≤45% of normal.
+explicitly-labeled error fares, or unlabeled fares at or below 35% of a
+researched normal for the destination.
 Runs hourly - lightweight feed checking.
 """
 
@@ -58,50 +59,65 @@ DESTINATIONS = {
     "FIH": ("Kinshasa", 1500, 1100, 850, 850),
 }
 
-# Build lookup by city name and country
-CITY_THRESHOLDS = {
-    info[0].lower(): {"normal": info[1], "good": info[2], "great": info[3], "wow": info[4]}
-    for info in DESTINATIONS.values()
+# What a round trip normally costs from the US East Coast, synced with
+# deal_finder.py's researched table, keyed by city, IATA code and country.
+# An unlabeled fare is judged against THIS and nothing else: a destination
+# missing here gets no unlabeled mistake-fare call. 2026-12: all 29 OMO
+# alerts sent Aug–Dec were judged against a $1200 default guess, because
+# none of their destinations were in the old 11-city table. None was a
+# mistake fare.
+NORMAL_PRICES = {
+    # West Africa
+    "lagos": 1200, "los": 1200, "nigeria": 1200,
+    "abuja": 1200, "abv": 1200,
+    "port harcourt": 1300, "phc": 1300,
+    "accra": 1100, "acc": 1100, "ghana": 1100,
+    "dakar": 1000, "dss": 1000, "senegal": 1000,
+    "freetown": 1100, "fna": 1100, "sierra leone": 1100,
+    "abidjan": 1300, "abj": 1300, "ivory coast": 1300, "cote d'ivoire": 1300,
+    "lome": 1300, "lomé": 1300, "lfw": 1300, "togo": 1300,
+    "cotonou": 1200, "coo": 1200, "benin": 1200,
+    "banjul": 1100, "bjl": 1100, "gambia": 1100,
+    "conakry": 1200, "cky": 1200, "guinea": 1200,
+    "monrovia": 1200, "rob": 1200, "liberia": 1200,
+    "ouagadougou": 1300, "oua": 1300, "burkina faso": 1300,
+    "niamey": 1300, "nim": 1300, "niger": 1300,
+    "bamako": 1200, "bko": 1200, "mali": 1200,
+    # Central Africa
+    "douala": 1000, "dla": 1000, "yaounde": 1000, "yaoundé": 1000, "nsi": 1000, "cameroon": 1000,
+    "kinshasa": 1500, "fih": 1500, "drc": 1500, "congo": 1500,
+    "libreville": 1400, "lbv": 1400, "gabon": 1400,
+    "brazzaville": 1400, "bzv": 1400,
+    "n'djamena": 1400, "ndj": 1400, "chad": 1400,
+    # East Africa
+    "addis ababa": 1100, "add": 1100, "ethiopia": 1100,
+    "nairobi": 1200, "nbo": 1200, "kenya": 1200,
+    "kigali": 1200, "kgl": 1200, "rwanda": 1200,
+    "entebbe": 1200, "kampala": 1200, "ebb": 1200, "uganda": 1200,
+    "dar es salaam": 1200, "dar": 1200, "tanzania": 1200,
+    "zanzibar": 1250, "znz": 1250,
+    "asmara": 1300, "asm": 1300, "eritrea": 1300,
+    "mogadishu": 1400, "mgq": 1400, "somalia": 1400,
+    # Southern Africa + Indian Ocean
+    "johannesburg": 1300, "joburg": 1300, "jnb": 1300, "south africa": 1300,
+    "cape town": 1300, "cpt": 1300,
+    "durban": 1300, "dbn": 1300,
+    "harare": 1300, "hre": 1300, "zimbabwe": 1300,
+    "lusaka": 1300, "lun": 1300, "zambia": 1300,
+    "lilongwe": 1350, "llw": 1350, "malawi": 1350,
+    "maputo": 1350, "mpm": 1350, "mozambique": 1350,
+    "gaborone": 1400, "gbe": 1400, "botswana": 1400,
+    "windhoek": 1400, "wdh": 1400, "namibia": 1400,
+    "antananarivo": 1500, "tnr": 1500, "madagascar": 1500,
+    "mauritius": 1400, "mru": 1400,
+    "seychelles": 1400, "sez": 1400,
+    # North Africa
+    "cairo": 900, "cai": 900, "egypt": 900,
+    "casablanca": 850, "cmn": 850, "marrakech": 850, "marrakesh": 850, "rak": 850,
+    "tangier": 850, "morocco": 850,
+    "tunis": 950, "tun": 950, "tunisia": 950,
+    "algiers": 900, "alg": 900, "algeria": 900,
 }
-CITY_THRESHOLDS.update({
-    info[0].lower().replace("é", "e"): {"normal": info[1], "good": info[2], "great": info[3], "wow": info[4]}
-    for info in DESTINATIONS.values()
-})
-# IATA codes
-CITY_THRESHOLDS.update({
-    code.lower(): {"normal": info[1], "good": info[2], "great": info[3], "wow": info[4]}
-    for code, info in DESTINATIONS.items()
-})
-# Countries (use Nigeria thresholds as default)
-COUNTRY_THRESHOLDS = {
-    "nigeria": {"normal": 1200, "good": 900, "great": 700, "wow": 700},
-    "ghana": {"normal": 1100, "good": 850, "great": 650, "wow": 650},
-    "senegal": {"normal": 1000, "good": 750, "great": 550, "wow": 550},
-    "sierra leone": {"normal": 1100, "good": 900, "great": 700, "wow": 700},
-    "ivory coast": {"normal": 1300, "good": 1000, "great": 800, "wow": 800},
-    "cote d'ivoire": {"normal": 1300, "good": 1000, "great": 800, "wow": 800},
-    "togo": {"normal": 1300, "good": 1000, "great": 750, "wow": 750},
-    "benin": {"normal": 1200, "good": 900, "great": 700, "wow": 700},
-    "cameroon": {"normal": 1000, "good": 800, "great": 600, "wow": 600},
-    "congo": {"normal": 1500, "good": 1100, "great": 850, "wow": 850},
-    "drc": {"normal": 1500, "good": 1100, "great": 850, "wow": 850},
-    # North Africa — synced with deal_finder.py. 2026-12: without these the
-    # $1200 default made Iberia's recurring ~$490 New York–Casablanca sale
-    # an OMO five times in three months.
-    "egypt": {"normal": 900, "good": 700, "great": 625, "wow": 550},
-    "morocco": {"normal": 850, "good": 650, "great": 575, "wow": 500},
-    "tunisia": {"normal": 950, "good": 750, "great": 650, "wow": 550},
-    "algeria": {"normal": 900, "good": 700, "great": 625, "wow": 550},
-}
-CITY_THRESHOLDS.update({
-    "cairo": COUNTRY_THRESHOLDS["egypt"],
-    "casablanca": COUNTRY_THRESHOLDS["morocco"],
-    "marrakech": COUNTRY_THRESHOLDS["morocco"],
-    "marrakesh": COUNTRY_THRESHOLDS["morocco"],
-    "tangier": COUNTRY_THRESHOLDS["morocco"],
-    "tunis": COUNTRY_THRESHOLDS["tunisia"],
-    "algiers": COUNTRY_THRESHOLDS["algeria"],
-})
 
 # RSS feeds with source names.
 # 2026-08-13 audit: secretflying killed RSS (every /feed/ URL serves the site
@@ -358,56 +374,51 @@ def extract_destination(text: str) -> str | None:
     return None
 
 
-def get_thresholds_for_dest(destination: str) -> dict | None:
-    """Get price thresholds for a destination."""
-    dest_lower = destination.lower()
-
-    # Try city name first
-    if dest_lower in CITY_THRESHOLDS:
-        return CITY_THRESHOLDS[dest_lower]
-
-    # Try country
-    for country, thresholds in COUNTRY_THRESHOLDS.items():
-        if country in dest_lower or dest_lower in country:
-            return thresholds
-
-    return None
+def get_normal_price(destination: str) -> int | None:
+    """Researched normal for a destination, or None when we have no number."""
+    return NORMAL_PRICES.get(destination.lower().replace("é", "e")) \
+        or NORMAL_PRICES.get(destination.lower())
 
 
-# An unlabeled fare this far below normal is mistake-fare-grade — nobody
-# prices 55%+ off on purpose. Labeled error fares pass regardless of price.
-MISTAKE_DISCOUNT_RATIO = 0.45
+# How far below normal an UNLABELED fare must be before it counts as a
+# mistake fare. Calibrated on real ones — the [MISTAKE FARE] alerts Thrifty
+# Traveler sent Kyra priced at 16% and 32% of the usual fare — with a
+# margin. Good sales trade at 50–70% of normal and are deal_finder.py's WOW
+# tier, which already scans these routes; at the old 45% every decent sale
+# became an OMO. Labeled error fares pass regardless of price.
+MISTAKE_DISCOUNT_RATIO = 0.35
+
+EXPLICIT_MISTAKE_TERMS = (
+    "mistake fare", "error fare", "pricing error", "glitch fare",
+    "mistake-fare", "error-fare",
+)
 
 
 def classify_deal(price: int, destination: str, text: str) -> dict | None:
     """
-    Classify a deal — mistake fares only; deal_finder.py owns routine deals.
-    Two ways in: the source explicitly calls it a mistake/error fare, or the
-    price is ≤45% of the destination's normal (deep enough that "the source
-    didn't say error fare" doesn't matter — TheFlightDeal, reddit and the
-    aggregators rarely label them).
+    Mistake fares only; deal_finder.py owns routine deals. Two ways in:
 
-    Mistake fares can be to ANY African destination, not just tracked cities.
+      1. The source calls it a mistake / error / glitch fare. Any price.
+      2. Unlabeled, but at or below 35% of a researched normal for the
+         destination (NORMAL_PRICES). No baseline, no call: an unlabeled
+         fare to a destination we have no number for is skipped however
+         cheap it reads. Guessing a normal is how a $243-a-night Egypt
+         package and a €477 Madrid sale were sent as "mistake fares".
     """
     text_lower = text.lower()
-    is_explicit_mistake = any(term in text_lower for term in [
-        "mistake fare", "error fare", "pricing error", "glitch fare",
-        "mistake-fare", "error-fare"
-    ])
+    is_explicit_mistake = any(term in text_lower for term in EXPLICIT_MISTAKE_TERMS)
 
-    # Get normal price if we have it, otherwise use default
-    thresholds = get_thresholds_for_dest(destination)
-    normal_price = thresholds["normal"] if thresholds else 1200  # Default for unknown African destinations
-
-    if not is_explicit_mistake and price > round(normal_price * MISTAKE_DISCOUNT_RATIO):
-        return None  # Skip - let deal_finder.py handle regular deals
+    normal_price = get_normal_price(destination)
+    if not is_explicit_mistake:
+        if normal_price is None or price > round(normal_price * MISTAKE_DISCOUNT_RATIO):
+            return None  # a sale at best — deal_finder.py's territory
 
     return {
         "tier": "mistake",
         "label": "OMO!",
         "action": "Drop everything. Book NOW.",
         "urgency": "critical",
-        "normal_price": normal_price,
+        "normal_price": normal_price,  # None for a labeled fare to an unlisted destination
     }
 
 
@@ -551,7 +562,9 @@ def build_deal_card_html(deal: dict) -> str:
     tier = deal.get("tier", "good")
     label = deal.get("label", "Deal")
     action = deal.get("action", "Book soon.")
-    normal_price = deal.get("normal_price", 1200)
+    normal_price = deal.get("normal_price")
+    normal_html = (f'<span style="font-size:14px;text-decoration:line-through;color:#909090;">${normal_price}</span>'
+                   if normal_price else "")
 
     # Color coding by tier
     colors = {
@@ -571,7 +584,7 @@ def build_deal_card_html(deal: dict) -> str:
         </div>
         <div style="font-size:24px;font-weight:800;color:#0D0D0D;margin-bottom:4px;">
             ${deal['price']} <span style="font-size:14px;font-weight:400;color:#525252;">to {deal['destination'].title()}</span>
-            <span style="font-size:14px;text-decoration:line-through;color:#909090;">${normal_price}</span>
+            {normal_html}
         </div>
         <div style="font-size:14px;color:#525252;margin-bottom:8px;">
             From: {deal.get('origin', 'US').upper()} | Source: {deal['source']}
@@ -731,9 +744,10 @@ def send_alert(deals: list):
     for deal in sorted_deals:
         label = deal.get("label", "Deal")
         action = deal.get("action", "Book soon.")
-        normal = deal.get("normal_price", "?")
+        normal = deal.get("normal_price")
         plain_body += f"{format_label_action(label, action)}\n"
-        plain_body += f"✈️ {deal['destination'].upper()}: ${deal['price']} (usually ${normal})\n"
+        usually = f" (usually ${normal})" if normal else ""
+        plain_body += f"✈️ {deal['destination'].upper()}: ${deal['price']}{usually}\n"
         plain_body += f"   {deal['title']}\n"
         plain_body += f"   Source: {deal['source']}\n"
         plain_body += f"   Link: {deal['url']}\n\n"
@@ -775,7 +789,7 @@ def main():
     print(f"{'='*60}")
     print(f"Checking {len(RSS_FEEDS)} RSS feeds + secretflying scrape...")
     print(f"Origins: US only | Destinations: anywhere in Africa")
-    print(f"Looking for labeled error fares, or unlabeled fares ≤45% of normal\n")
+    print(f"Looking for labeled error fares, or unlabeled fares ≤35% of a researched normal\n")
 
     # Load persistent state
     seen_deals = load_seen_deals()
