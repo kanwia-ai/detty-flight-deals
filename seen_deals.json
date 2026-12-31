@@ -89,12 +89,6 @@
     "last_seen": "2026-12-05",
     "dest_name": "Yaound\u00e9"
   },
-  "digest:JFK-DSS-std": {
-    "price": 849,
-    "tier": "digest",
-    "last_seen": "2026-10-31",
-    "dest_name": "Dakar"
-  },
   "digest:JFK-COO-std": {
     "price": 1009,
     "tier": "digest",
@@ -113,12 +107,6 @@
     "last_seen": "2026-11-07",
     "dest_name": "Zanzibar"
   },
-  "digest:JFK-LFW-std": {
-    "price": 1261,
-    "tier": "digest",
-    "last_seen": "2026-10-31",
-    "dest_name": "Lom\u00e9"
-  },
   "digest:JFK-RAK-std": {
     "price": 693,
     "tier": "digest",
@@ -130,12 +118,6 @@
     "tier": "digest",
     "last_seen": "2026-11-14",
     "dest_name": "Monrovia"
-  },
-  "digest:IAD-TUN-detty-2026": {
-    "price": 748,
-    "tier": "digest",
-    "last_seen": "2026-10-31",
-    "dest_name": "Tunis"
   },
   "digest:EWR-CMN-detty-2026": {
     "price": 719,
@@ -334,12 +316,6 @@
     "tier": "digest",
     "last_seen": "2026-12-12",
     "dest_name": "Kigali"
-  },
-  "digest:JFK-FNA-detty-2026": {
-    "price": 1727,
-    "tier": "digest",
-    "last_seen": "2026-10-31",
-    "dest_name": "Freetown"
   },
   "digest:ATL-LFW-detty-2026": {
     "price": 1251,
